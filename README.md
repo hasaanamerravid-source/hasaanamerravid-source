@@ -64,9 +64,3 @@
 - **[FlintQode](https://github.com/hasaanamerravid-source/FlintQode)** — Editor and Markdown preview app built with Tauri 2, Rust, SolidJS, CodeMirror 6, Vite, TypeScript, Zustand, and marked + DOMPurify.
 
 ---
-
-### GitHub Overview
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hasaanamerravid-source&layout=compact&langs_count=6&bg_color=00000000&title_color=9CA3AF&text_color=D1D5DB&hide_border=true" height="150" alt="Top Languages" />
-</p>
